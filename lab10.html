@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <title>LAB10</title>
+  <style>
+    body {
+      background: #222;
+      color: #eee;
+      font-family: Arial, sans-serif;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      padding: 24px;
+    }
+    .panel {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    canvas {
+      background: #333;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+    }
+    label {
+      font-size: 14px;
+    }
+    input[type="number"] {
+      width: 64px;
+      padding: 4px;
+      border-radius: 6px;
+      border: 1px solid #555;
+      background: #111;
+      color: #fff;
+    }
+    button {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      background: #6fd277;
+      color: white;
+    }
+    button.secondary {
+      background: #1976d2;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <canvas id="canvas" width="400" height="400"></canvas>
+  </div>
+
+  <div class="panel">
+    <h2>Tsag tohiruulah</h2>
+    <label>Hour <input id="inHour" type="number" min="0" max="23" value="0"></label>
+    <label>Minute <input id="inMinute" type="number" min="0" max="59" value="0"></label>
+    <label>Second <input id="inSecond" type="number" min="0" max="59" value="0"></label>
+    <div style="display:flex; gap:8px; margin-top:8px;">
+      <button id="setBtn">Set Time</button>
+      <button id="systemBtn" class="secondary">System Time</button>
+  <script src="lab10.js"></script>
+
+</body>
+</html>
